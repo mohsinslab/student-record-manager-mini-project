@@ -1,0 +1,30 @@
+Uses:
+
+loops for menus
+conditions for choices
+functions for each operation
+file handling to store data
+data structures like list/dictionary
+exception handling for invalid input
+class/object for Student
+
+Core idea:
+A user can manage student data from the terminal, and records stay saved even after closing the program.
+
+
+
+
+*---------*
+project structures
+*---------*
+
+Student Record Manager
+│
+├── Add Student
+├── View Students
+├── Search Student
+├── Update Student
+├── Delete Student
+├── Save Data
+└── Exit
+
